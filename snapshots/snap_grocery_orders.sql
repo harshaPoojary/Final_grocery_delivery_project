@@ -5,7 +5,7 @@
         target_schema='snapshot',
         unique_key='order_id',
         strategy='check',
-        check_cols='all'
+        check_cols=['customer_id', 'city', 'category', 'quantity', 'total_price']
     )
 }}
 
