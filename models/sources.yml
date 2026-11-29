@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: silver
+    catalog: grocery_delivery_project
+    schema: silver
+    tables:
+      - name: silver_table
+      - name: cleaned_incremental
