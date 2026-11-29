@@ -5,7 +5,18 @@
         target_schema='snapshot',
         unique_key='order_id',
         strategy='check',
-        check_cols=['customer_id', 'city', 'category', 'quantity', 'total_price']
+        check_cols=[
+            'customer_id',
+            'customer_name',
+            'city',
+            'product_name',
+            'category',
+            'quantity',
+            'unit_price',
+            'discount',
+            'delivery_status',
+            'net_sales'
+        ]
     )
 }}
 
