@@ -2,7 +2,7 @@ name: 'grocery_delivery_project'
 version: '1.0.0'
 config-version: 2
 
-profile: 'grocery_delivery_project'
+
 
 model-paths: ["models"]
 analysis-paths: ["analyses"]
